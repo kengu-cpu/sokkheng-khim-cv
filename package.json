@@ -1,0 +1,14 @@
+{
+  "name": "sokkheng-khim-cv",
+  "version": "1.0.0",
+  "description": "Personal CV / portfolio site for Sokkheng Khim",
+  "private": true,
+  "scripts": {
+    "start": "serve .",
+    "watch": "live-server ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.3",
+    "live-server": "^1.2.2"
+  }
+}
